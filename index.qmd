@@ -1,0 +1,19 @@
+---
+title: "R_malaria example"
+format: html
+editor: visual
+---
+
+adding libraries
+```{r}
+library(readr)
+library(dplyr)
+library(ggplot2)
+library(plotly)
+```
+
+add data
+```{r}
+case_data <- read_csv("data/malaria_routine_data.csv")
+```
+
